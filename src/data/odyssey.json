@@ -1,0 +1,995 @@
+{
+  "bookId": "odyssey",
+  "title": "The Odyssey",
+  "subtitle": "Books 1–24",
+  "shortTitle": "The Odyssey",
+  "estTotalHours": "12h",
+  "partTitles": {
+    "1": "Part I — The Telemachy (Books 1–4)",
+    "2": "Part II — Calypso & the Phaeacians (Books 5–8)",
+    "3": "Part III — The Great Wanderings (Books 9–12)",
+    "4": "Part IV — The Return to Ithaca (Books 13–24)"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "bookPart": 1,
+      "chapterNumber": 1,
+      "title": "Athena Inspires the Prince",
+      "estAudioMinutes": 27,
+      "arc": "Ithaca",
+      "routeStop": "Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "Ten years after the fall of Troy, Odysseus is still missing—and his house on Ithaca is overrun by arrogant suitors.",
+        "remember": [
+          "The Trojan War ended ten years ago; most surviving Greek heroes have long since returned home.",
+          "In ancient Greece, hospitality (xenia) is a sacred duty enforced by Zeus—abusing a host’s home is a grave offense."
+        ],
+        "watchOut": "The epic begins in the middle of the story (in medias res) and focuses first on Odysseus’s son, Telemachus, not Odysseus himself."
+      },
+      "afterYouRead": {
+        "summary": [
+          "On Olympus, Zeus reflects on mortal responsibility, and Athena wins permission to help Odysseus finally return home while Poseidon is away.",
+          "Disguised as a sea captain named Mentes, Athena visits Ithaca and finds the palace packed with suitors feasting on Odysseus’s wealth while pressuring Penelope to remarry.",
+          "Athena urges the hesitant young Telemachus to call an assembly, denounce the suitors, and sail abroad for news of his father."
+        ],
+        "connects": "Sets both engines of the epic in motion: the gods clearing Odysseus’s way home, and Telemachus stepping out of boyhood."
+      },
+      "entitiesIntroduced": ["odysseus", "telemachus", "penelope", "athena", "zeus", "poseidon", "ithaca", "suitors", "xenia"]
+    },
+    {
+      "id": 2,
+      "bookPart": 1,
+      "chapterNumber": 2,
+      "title": "Telemachus Sets Sail",
+      "estAudioMinutes": 26,
+      "arc": "Ithaca",
+      "routeStop": "Ithaca",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "For the first time in twenty years, the people of Ithaca gather in assembly to hear the prince challenge the suitors.",
+        "remember": [
+          "Athena (as Mentes) advised Telemachus to confront the suitors publicly before leaving Ithaca.",
+          "Antinous and Eurymachus are the most outspoken leaders among the suitors."
+        ],
+        "watchOut": "Watch for Penelope’s clever weaving trick—it establishes her as a match for Odysseus’s famous cunning."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Telemachus speaks boldly at the assembly, condemning the suitors for draining his household. They blame Penelope for delaying them by weaving and unweaving Laertes’s burial shroud.",
+          "Two eagles appear and tear at each other—an omen interpreted as Odysseus’s return and vengeance—but the suitors mock the warning.",
+          "With Athena disguised as Mentor securing a ship and crew, Telemachus secretly sets sail at night for Pylos."
+        ],
+        "connects": "Shows Telemachus’s first real act of defiance and opens his coming-of-age journey."
+      },
+      "entitiesIntroduced": ["antinous", "eurymachus", "mentor", "eurycleia", "laertes"]
+    },
+    {
+      "id": 3,
+      "bookPart": 1,
+      "chapterNumber": 3,
+      "title": "King Nestor Remembers",
+      "estAudioMinutes": 31,
+      "arc": "The Telemachy",
+      "routeStop": "Pylos",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "Telemachus lands at Pylos to question aged King Nestor, a respected veteran of Troy.",
+        "remember": [
+          "Athena is traveling alongside Telemachus disguised as his old family friend Mentor.",
+          "Nestor is known for his wisdom, long stories, and devotion to the gods."
+        ],
+        "watchOut": "Notice the sharp contrast between Nestor’s orderly, pious household and the chaotic feast back on Ithaca."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Nestor welcomes Telemachus with proper hospitality during a grand sacrifice to Poseidon, though he has no certain news of Odysseus.",
+          "He recounts the bitter aftermath of Troy, including the murder of Agamemnon by Aegisthus and Orestes’s revenge—a model for how a son should act.",
+          "Nestor advises Telemachus to travel overland to Sparta to ask Menelaus, and Athena departs in the form of a sea-eagle, revealing her divinity."
+        ],
+        "connects": "Gives Telemachus a living example of heroic order and sends him deeper into the wider Greek world."
+      },
+      "entitiesIntroduced": ["nestor", "pylos", "agamemnon", "orestes"]
+    },
+    {
+      "id": 4,
+      "bookPart": 1,
+      "chapterNumber": 4,
+      "title": "The King and Queen of Sparta",
+      "estAudioMinutes": 46,
+      "arc": "The Telemachy",
+      "routeStop": "Sparta",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "At Menelaus and Helen’s glittering palace in Sparta, Telemachus finally gets hard news about his father.",
+        "remember": [
+          "Menelaus and Helen were at the center of the Trojan War and wandered for years before returning to Sparta.",
+          "Telemachus is traveling with Nestor’s son, Pisistratus."
+        ],
+        "watchOut": "Keep an ear out for Helen and Menelaus’s conflicting stories about Odysseus at Troy—and the sharp cut back to Ithaca at the end."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Menelaus and Helen recognize Telemachus from his resemblance to Odysseus. Over drugged wine, they share memories of Odysseus’s daring during the Trojan War.",
+          "Menelaus recounts wrestling the shape-shifting sea god Proteus in Egypt, who revealed that Odysseus is still alive—trapped on Calypso’s island.",
+          "Back in Ithaca, the furious suitors learn Telemachus has sailed away and plot an ambush to kill him on his return, while Athena comforts Penelope in a dream."
+        ],
+        "connects": "Confirms Odysseus is alive and raises the stakes on Ithaca from robbery to murder."
+      },
+      "entitiesIntroduced": ["menelaus", "helen", "sparta", "proteus", "calypso"]
+    },
+    {
+      "id": 5,
+      "bookPart": 2,
+      "chapterNumber": 5,
+      "title": "Odysseus — Nymph and Shipwreck",
+      "estAudioMinutes": 31,
+      "arc": "Ogygia",
+      "routeStop": "Ogygia",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "We finally meet Odysseus himself—seven years into captivity on an island paradise, weeping for home.",
+        "remember": [
+          "Menelaus told Telemachus that Odysseus is being held against his will by the nymph Calypso.",
+          "Zeus has promised Athena that Odysseus will be allowed to leave."
+        ],
+        "watchOut": "Pay attention to Odysseus’s choice when offered immortality: it defines the entire philosophy of the poem."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Hermes delivers Zeus’s order to Calypso: release Odysseus. Calypso protests the gods’ double standards but reluctantly obeys.",
+          "Odysseus refuses Calypso’s offer to make him immortal, choosing his mortal wife and rocky home over endless youth. He builds a raft and sets sail.",
+          "Poseidon spots him, unleashes a ferocious storm, and shatters the raft. Aided by the sea goddess Ino’s magic veil, Odysseus barely swims ashore on Scheria."
+        ],
+        "connects": "Introduces Odysseus as a vulnerable, resilient survivor rather than a distant legend."
+      },
+      "entitiesIntroduced": ["hermes", "ogygia", "scheria"]
+    },
+    {
+      "id": 6,
+      "bookPart": 2,
+      "chapterNumber": 6,
+      "title": "The Princess and the Stranger",
+      "estAudioMinutes": 21,
+      "arc": "Phaeacia",
+      "routeStop": "Scheria",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "Naked, salted, and exhausted in the bushes, Odysseus must persuade a young princess not to flee at the sight of him.",
+        "remember": [
+          "Odysseus has lost every ship, companion, and scrap of clothing from Troy.",
+          "He is stranded on Scheria, land of the wealthy, seafaring Phaeacians."
+        ],
+        "watchOut": "Watch how Odysseus uses pure eloquence—not strength—to win his first ally."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Athena visits Princess Nausicaa in a dream, prompting her to take her maids to the river to wash clothes.",
+          "Their ball game wakes Odysseus. With a masterful, gentle speech—comparing Nausicaa to a young palm tree—he wins her trust, food, and clothes.",
+          "To protect her reputation from gossip, Nausicaa directs him to follow behind her into the city and appeal directly to her mother, Queen Arete."
+        ],
+        "connects": "Restores Odysseus’s humanity and dignity through kindness and tact."
+      },
+      "entitiesIntroduced": ["nausicaa", "phaeacians"]
+    },
+    {
+      "id": 7,
+      "bookPart": 2,
+      "chapterNumber": 7,
+      "title": "Phaeacia’s Halls and Gardens",
+      "estAudioMinutes": 21,
+      "arc": "Phaeacia",
+      "routeStop": "Scheria",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "Cloaked in a mist by Athena, Odysseus enters the gleaming palace of King Alcinous and Queen Arete.",
+        "remember": [
+          "Nausicaa warned Odysseus to win Queen Arete’s favor first.",
+          "Odysseus still has not told anyone his real name."
+        ],
+        "watchOut": "Notice how gracefully Odysseus handles Arete’s sharp question about whose clothes he is wearing."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Guided by Athena through the streets, Odysseus marvels at the Phaeacians’ ships and miraculous ever-bearing orchards.",
+          "He kneels in supplication at Queen Arete’s knees, and King Alcinous warmly welcomes him with food and promises him safe passage home.",
+          "When Arete privately recognizes Nausicaa’s cloak, Odysseus tells the truth of his shipwreck and discreetly shields the princess from blame."
+        ],
+        "connects": "Secures the Phaeacians’ promise of a ship—the very vessel that will finally carry him back to Ithaca."
+      },
+      "entitiesIntroduced": ["alcinous", "arete"]
+    },
+    {
+      "id": 8,
+      "bookPart": 2,
+      "chapterNumber": 8,
+      "title": "A Day for Songs and Contests",
+      "estAudioMinutes": 35,
+      "arc": "Phaeacia",
+      "routeStop": "Scheria",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "Feasts, athletic games, and a blind bard’s songs push Odysseus closer to revealing who he really is.",
+        "remember": [
+          "Alcinous and his court still believe their guest is an unnamed shipwrecked traveler.",
+          "Demodocus is the Phaeacians’ gifted blind minstrel."
+        ],
+        "watchOut": "The bard’s three songs mirror Odysseus’s own life—and the third one breaks his composure."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Demodocus sings of a quarrel between Odysseus and Achilles at Troy; Odysseus hides his tears beneath his cloak.",
+          "During athletic contests, a brash young Phaeacian mocks Odysseus as a merchant. Stung, Odysseus hurls a heavy discus far beyond everyone else’s mark.",
+          "After a lighthearted song about Ares and Aphrodite, Odysseus asks Demodocus to sing of the Trojan Horse—and weeps so bitterly that Alcinous stops the music and asks his name."
+        ],
+        "connects": "Sets up the iconic reveal and the legendary four-book flashback that follows."
+      },
+      "entitiesIntroduced": ["demodocus", "trojan_horse"]
+    },
+    {
+      "id": 9,
+      "bookPart": 3,
+      "chapterNumber": 9,
+      "title": "In the One-Eyed Giant’s Cave",
+      "estAudioMinutes": 36,
+      "arc": "The Wanderings",
+      "routeStop": "Land of the Cyclopes",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "Odysseus finally speaks his name—and begins recounting the disasters that stole ten years of his life.",
+        "remember": [
+          "This begins a flashback narrated by Odysseus himself at Alcinous’s banquet.",
+          "Note that Odysseus is telling his own story to hosts he wants to impress."
+        ],
+        "watchOut": "Watch both sides of Odysseus’s character here: brilliant trickster inside the cave, dangerously proud outside it."
+      },
+      "afterYouRead": {
+        "summary": [
+          "After sacking the Cicones and dragging his men away from the memory-erasing Lotus-Eaters, Odysseus enters the cave of Polyphemus, a monstrous one-eyed Cyclops.",
+          "Polyphemus devours several companions. Odysseus gets him drunk, gives his name as 'Nobody' (Outis), blinds him with a sharpened stake, and escapes strapped beneath the giant’s sheep.",
+          "From his ship, Odysseus foolishly boasts his real name—allowing Polyphemus to pray to his father, Poseidon, to curse Odysseus’s voyage home."
+        ],
+        "connects": "Explains why Poseidon hates Odysseus and turns hubris into the turning point of his entire journey."
+      },
+      "entitiesIntroduced": ["polyphemus", "cyclopes", "lotus_eaters"]
+    },
+    {
+      "id": 10,
+      "bookPart": 3,
+      "chapterNumber": 10,
+      "title": "The Bewitching Queen of Aeaea",
+      "estAudioMinutes": 35,
+      "arc": "The Wanderings",
+      "routeStop": "Aeaea (Circe’s Island)",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "Within sight of home, disaster strikes again—followed by cannibal giants and a goddess who turns men into swine.",
+        "remember": [
+          "Poseidon’s curse is now active against Odysseus and his crew.",
+          "Odysseus’s remaining fleet has twelve ships."
+        ],
+        "watchOut": "Notice the escalating pattern: curiosity and lack of self-control keep costing Odysseus men."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Wind god Aeolus gives Odysseus a leather bag holding all adverse winds. Just as Ithaca appears on the horizon, his suspicious crew opens the bag, blowing them straight back.",
+          "At the harbor of the giant Laestrygonians, eleven of Odysseus’s twelve ships are smashed and the crews devoured. Only his own ship escapes to Aeaea.",
+          "The witch-goddess Circe turns his scouting party into pigs. Protected by Hermes’s magic herb (moly), Odysseus resists her spell, frees his men, stays a year, and is told he must consult Tiresias in the Underworld."
+        ],
+        "connects": "Reduces Odysseus to a single ship and launches the haunting descent to the land of the dead."
+      },
+      "entitiesIntroduced": ["aeolus", "laestrygonians", "circe", "aeaea"]
+    },
+    {
+      "id": 11,
+      "bookPart": 3,
+      "chapterNumber": 11,
+      "title": "The Kingdom of the Dead",
+      "estAudioMinutes": 38,
+      "arc": "The Wanderings",
+      "routeStop": "The Underworld",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "At the misty edge of the world, Odysseus sacrifices rams to summon the spirits of the dead.",
+        "remember": [
+          "Circe instructed Odysseus to seek the blind prophet Tiresias to learn how to reach Ithaca.",
+          "The dead cannot speak until they drink from the trench of sacrificial blood."
+        ],
+        "watchOut": "This is the emotional heart of the wanderings—especially Odysseus’s meetings with his mother, Agamemnon, and Achilles."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Tiresias warns Odysseus not to harm the sacred cattle of Helios on Thrinacia, and foretells trouble with suitors at home—plus a final inland journey after his return.",
+          "Odysseus speaks with his mother Anticleia, who died of grief waiting for him. Agamemnon warns him to return to Ithaca cautiously, while Achilles says he would rather be a live peasant than king of the dead.",
+          "After seeing legendary heroes and tormented spirits, Odysseus grows frightened by the surging shades and hurries back to his ship."
+        ],
+        "connects": "Transforms the poem from adventure tales into a meditation on mortality, memory, and what makes life worth living."
+      },
+      "entitiesIntroduced": ["tiresias", "anticleia", "achilles", "underworld"]
+    },
+    {
+      "id": 12,
+      "bookPart": 3,
+      "chapterNumber": 12,
+      "title": "The Cattle of the Sun",
+      "estAudioMinutes": 29,
+      "arc": "The Wanderings",
+      "routeStop": "Thrinacia",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "Odysseus faces the most famous gauntlet in mythology: Sirens, Scylla, Charybdis, and a fatal test of temptation.",
+        "remember": [
+          "Tiresias warned that harming the Sun god Helios’s cattle will cost Odysseus every remaining companion.",
+          "Circe gives him detailed tactical advice before he sails again."
+        ],
+        "watchOut": "Pay close attention to why Odysseus is asleep during the fatal mistake on Thrinacia."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Odysseus plugs his men’s ears with wax and has himself lashed to the mast so he alone can hear the deadly song of the Sirens.",
+          "Sailing between the whirlpool Charybdis and the six-headed monster Scylla, he loses six men—the heartbreaking price of saving the ship.",
+          "Stranded by storms on Thrinacia, the starving crew slaughters Helios’s sacred cattle while Odysseus prays and falls asleep. Zeus destroys the ship with a thunderbolt; Odysseus alone drifts back to Calypso’s island, ending his flashback."
+        ],
+        "connects": "Brings the narrative cleanly full circle to where we met Odysseus in Book 5."
+      },
+      "entitiesIntroduced": ["sirens", "scylla", "charybdis", "thrinacia", "helios"]
+    },
+    {
+      "id": 13,
+      "bookPart": 4,
+      "chapterNumber": 13,
+      "title": "Ithaca at Last",
+      "estAudioMinutes": 28,
+      "arc": "Ithaca",
+      "routeStop": "Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "After twenty years away, Odysseus finally wakes up on the rocky shore of his homeland—and doesn’t recognize it.",
+        "remember": [
+          "Odysseus’s tale has ended; we are back in the present with the Phaeacians.",
+          "Agamemnon warned Odysseus never to walk openly into his own palace."
+        ],
+        "watchOut": "This is the great hinge of the epic: the wanderer gives way to the disguised strategist."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Loaded with Phaeacian gifts, Odysseus sleeps through the miraculous overnight voyage and is set gently on Ithaca’s shore. Poseidon punishes the Phaeacians by turning their ship to stone.",
+          "Shrouded in mist by Athena, Odysseus initially thinks he has been tricked into landing somewhere else—then tests the goddess with a clever lie when she appears as a shepherd.",
+          "Delighted by his wit, Athena reveals herself, helps hide his treasure, and magically transforms him into a frail old beggar so he can scout Ithaca safely."
+        ],
+        "connects": "Shifts the entire epic into stealth mode: patience, disguise, and planning."
+      },
+      "entitiesIntroduced": ["eumaeus"]
+    },
+    {
+      "id": 14,
+      "bookPart": 4,
+      "chapterNumber": 14,
+      "title": "The Loyal Swineherd",
+      "estAudioMinutes": 32,
+      "arc": "Ithaca",
+      "routeStop": "Eumaeus’s Hut",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "Disguised as a beggar, Odysseus visits his humble swineherd Eumaeus—the first true test of who remains loyal on Ithaca.",
+        "remember": [
+          "Odysseus looks completely unrecognizable thanks to Athena’s magic.",
+          "Eumaeus has tended Odysseus’s herds for twenty years without knowing if his master lives."
+        ],
+        "watchOut": "Listen closely to Odysseus’s invented 'Cretan lie'—it reveals his instinct to probe people before trusting them."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Eumaeus rescues the beggar from his guard dogs and treats him with warm, selfless hospitality—even though he believes Odysseus is dead.",
+          "Still in disguise, Odysseus spins an elaborate false backstory about Troy and Egypt and swears that Odysseus will return soon.",
+          "That night, Odysseus tells a quick tale to win himself a spare cloak from Eumaeus, smiling inwardly at his servant’s kindness."
+        ],
+        "connects": "Shows that true nobility and xenia survive in the humblest hut, not in the palace."
+      },
+      "entitiesIntroduced": []
+    },
+    {
+      "id": 15,
+      "bookPart": 4,
+      "chapterNumber": 15,
+      "title": "The Prince Returns",
+      "estAudioMinutes": 34,
+      "arc": "Ithaca",
+      "routeStop": "Eumaeus’s Hut",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "Both father and son are converging on the exact same hillside hut on Ithaca.",
+        "remember": [
+          "Telemachus is still in Sparta, unaware of the suitors’ ambush waiting in the sea strait.",
+          "Odysseus is staying overnight with Eumaeus."
+        ],
+        "watchOut": "Notice the parallel pacing: the two halves of the story are about to snap together."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Athena visits Telemachus in Sparta and urges him to sail home at once—giving him the exact route to dodge the suitors’ ambush.",
+          "Before leaving, Telemachus takes aboard the fugitive prophet Theoclymenus. On Ithaca, Eumaeus tells Odysseus the tragic story of how he was kidnapped as a child and raised by Odysseus’s mother.",
+          "Telemachus lands safely on Ithaca, spots an auspicious hawk omen, and heads straight up the hills to Eumaeus’s hut."
+        ],
+        "connects": "Brings Telemachus back alive and sets the stage for the reunion."
+      },
+      "entitiesIntroduced": ["theoclymenus"]
+    },
+    {
+      "id": 16,
+      "bookPart": 4,
+      "chapterNumber": 16,
+      "title": "Father and Son",
+      "estAudioMinutes": 29,
+      "arc": "Ithaca",
+      "routeStop": "Eumaeus’s Hut",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "After twenty years apart, Odysseus and Telemachus stand face to face in Eumaeus’s hut.",
+        "remember": [
+          "Telemachus was an infant when Odysseus left for Troy; he has never known his father.",
+          "The suitors outnumber them by more than fifty to one."
+        ],
+        "watchOut": "One of the most moving recognition scenes in all of literature—watch how Athena times the reveal."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Telemachus greets the beggar courteously and sends Eumaeus to tell Penelope he is safely home.",
+          "Alone with his son, Athena briefly lifts Odysseus’s disguise. Father and son embrace and weep wildly once Telemachus accepts this is not a god’s trick.",
+          "They form their battle plan: Odysseus will enter the palace as a beggar, endure any abuse, and wait for the signal to lock away the hall’s weapons. Back in town, the suitors plot a bolder assassination."
+        ],
+        "connects": "Turns Odysseus from a lone avenger into a father-and-son team."
+      },
+      "entitiesIntroduced": []
+    },
+    {
+      "id": 17,
+      "bookPart": 4,
+      "chapterNumber": 17,
+      "title": "Stranger at the Gates",
+      "estAudioMinutes": 36,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "Odysseus finally walks through the doors of his own home—as a despised beggar.",
+        "remember": [
+          "Penelope does not know Odysseus has returned; Telemachus is sworn to secrecy.",
+          "Only Eumaeus and Telemachus know the beggar’s true identity."
+        ],
+        "watchOut": "Keep a tissue ready for Argus—the oldest, most heartbreaking loyalty test in the poem."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Telemachus returns to the palace and Penelope hears Theoclymenus prophesy that Odysseus is already on Ithaca.",
+          "Walking to town with Eumaeus, Odysseus is kicked and insulted by the disloyal goatherd Melanthius. At the gate, his dying dog Argus recognizes him after twenty years, wags his tail, and breathes his last.",
+          "Inside the banquet hall, Odysseus begs from table to table to gauge each suitor’s character. Antinous hurls a footstool at him, shocking even the other suitors."
+        ],
+        "connects": "Proves the suitors’ arrogance is beyond redemption and intensifies Odysseus’s quiet rage."
+      },
+      "entitiesIntroduced": ["argus", "melanthius"]
+    },
+    {
+      "id": 18,
+      "bookPart": 4,
+      "chapterNumber": 18,
+      "title": "The Beggar-King of Ithaca",
+      "estAudioMinutes": 27,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "The suitors amuse themselves by forcing two beggars to fight in the hall—unaware one of them is the king.",
+        "remember": [
+          "Odysseus must keep his disguise intact and not tip his hand too early.",
+          "Amphinomus is the one somewhat decent suitor among the crowd."
+        ],
+        "watchOut": "Watch Odysseus try to give Amphinomus a quiet chance to leave—and Penelope’s dazzling appearance."
+      },
+      "afterYouRead": {
+        "summary": [
+          "A greedy local beggar named Irus picks a fight; Odysseus knocks him out with one careful, restrained punch so as not to expose his full heroic strength.",
+          "Odysseus warns the sympathetic suitor Amphinomus to go home before disaster strikes, but Athena binds him to his fate.",
+          "Enhanced in beauty by Athena, Penelope descends to the hall, charms the suitors into sending her gifts, and Odysseus silently smiles at his wife’s shrewdness before enduring more insults."
+        ],
+        "connects": "Shows husband and wife thinking alike long before they speak."
+      },
+      "entitiesIntroduced": ["amphinomus"]
+    },
+    {
+      "id": 19,
+      "bookPart": 4,
+      "chapterNumber": 19,
+      "title": "Penelope and Her Guest",
+      "estAudioMinutes": 36,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "Alone by the firelight at night, Odysseus sits face to face with Penelope for the first time in twenty years.",
+        "remember": [
+          "Odysseus and Telemachus have hidden the hall’s weapons upstairs.",
+          "Eurycleia is the aged nurse who raised Odysseus from infancy."
+        ],
+        "watchOut": "Look for the scar on Odysseus’s thigh—and the astonishing test Penelope announces at the end."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Penelope questions the beggar closely. He spins another believable tale claiming he once hosted Odysseus—and describes Odysseus’s exact cloak and brooch, reducing Penelope to tears.",
+          "Washing the beggar’s feet, old nurse Eurycleia spots the distinctive boar-hunt scar on his thigh and recognizes him. Odysseus clamps her mouth shut and swears her to silence.",
+          "Penelope reveals she can stall no longer: tomorrow she will hold a contest with Odysseus’s great bow, promising to marry whoever strings it and shoots an arrow through twelve axe heads."
+        ],
+        "connects": "Hands Odysseus the exact weapon he needs to reclaim his hall."
+      },
+      "entitiesIntroduced": ["odysseus_bow"]
+    },
+    {
+      "id": 20,
+      "bookPart": 4,
+      "chapterNumber": 20,
+      "title": "Portents Gather",
+      "estAudioMinutes": 24,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "normal",
+      "beforeYouRead": {
+        "hook": "A sleepless, ominous night gives way to the suitors’ final feast.",
+        "remember": [
+          "The bow contest is set for the following day.",
+          "Not everyone on Ithaca is loyal—some servants have sided with the suitors."
+        ],
+        "watchOut": "Notice the eerie, hallucinatory vision from Theoclymenus near the end—pure calm before the storm."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Both Odysseus and Penelope lie awake praying—he trying to hold back his fury at the unfaithful maids, she wishing for a swift death rather than marrying a suitor.",
+          "Morning brings Zeus’s thunder omen. Odysseus tests the cowherd Philoetius, who proves just as fiercely loyal as Eumaeus.",
+          "At the feast, Athena makes the suitors laugh hysterically out of their minds while Theoclymenus sees their walls dripping with blood before fleeing the hall."
+        ],
+        "connects": "Tightens the tension to the breaking point right before the contest."
+      },
+      "entitiesIntroduced": ["philoetius"]
+    },
+    {
+      "id": 21,
+      "bookPart": 4,
+      "chapterNumber": 21,
+      "title": "Odysseus Strings His Bow",
+      "estAudioMinutes": 27,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "One by one, the suitors step up to bend the great bow—and fail miserably.",
+        "remember": [
+          "Telemachus and Odysseus have already planned to trap the suitors inside the hall.",
+          "Only Odysseus has the skill and strength to string this specific bow."
+        ],
+        "watchOut": "Savor the final image of this book: Homer compares stringing a war bow to tuning a lyre."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Penelope fetches Odysseus’s massive bow. Telemachus nearly strings it himself on the fourth try before halting at a subtle nod from his father.",
+          "None of the suitors can even bend it. Quietly slipping outside, Odysseus reveals himself to Eumaeus and Philoetius, showing them the scar, and orders them to lock the palace doors.",
+          "When Odysseus asks to try the bow, the suitors explode in outrage until Penelope insists. Odysseus strings it effortlessly, plucks the string like a swallow’s cry, and fires cleanly through all twelve axe heads."
+        ],
+        "connects": "Ends the disguise forever and sets the climax directly on the next page."
+      },
+      "entitiesIntroduced": []
+    },
+    {
+      "id": 22,
+      "bookPart": 4,
+      "chapterNumber": 22,
+      "title": "Slaughter in the Hall",
+      "estAudioMinutes": 31,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "With the doors bolted and Odysseus standing on the threshold with a quiver of arrows, the reckoning begins.",
+        "remember": [
+          "The suitors plotted to murder Telemachus and robbed Odysseus’s estate for years.",
+          "Only the weapons hidden upstairs by Telemachus remain available."
+        ],
+        "watchOut": "This is the fiercest, most visceral book in the epic—watch who Odysseus spares and why."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Odysseus leaps onto the threshold, strips off his rags, and fires his first arrow straight through Antinous’s throat as he lifts a golden cup.",
+          "Eurymachus begs for a deal, blaming Antinous, but Odysseus refuses mercy. With Telemachus, Eumaeus, Philoetius, and Athena’s unseen aid, Odysseus defeats the suitors despite Melanthius smuggling arms from the storeroom.",
+          "Odysseus spares only the bard Phemius and the herald Medon. Afterward, the disloyal maids are forced to clean the hall and are executed, and the hall is purged with fire and sulfur."
+        ],
+        "connects": "Completes the violent reclamation of Ithaca—leaving only the hardest, gentlest test of all."
+      },
+      "entitiesIntroduced": []
+    },
+    {
+      "id": 23,
+      "bookPart": 4,
+      "chapterNumber": 23,
+      "title": "The Great Rooted Bed",
+      "estAudioMinutes": 23,
+      "arc": "Ithaca",
+      "routeStop": "Palace of Ithaca",
+      "relevance": "decisive",
+      "beforeYouRead": {
+        "hook": "The hall is quiet, the suitors are gone—yet Penelope refuses to embrace the man sitting across from her.",
+        "remember": [
+          "Penelope has waited twenty years and has guarded her heart against every rumor and trickster.",
+          "Odysseus is known above all for cunning; Penelope has just as much."
+        ],
+        "watchOut": "The secret of the marriage bed is the most famous twist of recognition in Western literature."
+      },
+      "afterYouRead": {
+        "summary": [
+          "Eurycleia wakes Penelope with the news, but Penelope remains guarded—wondering if a god is playing a trick. She tests Odysseus calmly by ordering their bed moved outside the chamber.",
+          "Odysseus erupts in disbelief and reveals the secret only they know: he carved the bed around the trunk of a living olive tree rooted deep in the earth, so it cannot be moved.",
+          "Penelope finally breaks down and embraces him. That night, they share their long-delayed reunion and tell each other everything that happened over twenty years."
+        ],
+        "connects": "Proves Penelope is Odysseus’s complete equal in wit, patience, and devotion."
+      },
+      "entitiesIntroduced": []
+    },
+    {
+      "id": 24,
+      "bookPart": 4,
+      "chapterNumber": 24,
+      "title": "Peace",
+      "estAudioMinutes": 32,
+      "arc": "Ithaca",
+      "routeStop": "Ithaca (Home)",
+      "relevance": "high",
+      "beforeYouRead": {
+        "hook": "The dead suitors descend to the Underworld, Odysseus meets his aged father, and Ithaca faces the threat of civil war.",
+        "remember": [
+          "The suitors were the sons of Ithaca’s noblest families—their fathers will want blood.",
+          "Laertes has been living in poverty on a farm, grieving for his son."
+        ],
+        "watchOut": "Watch how Athena stops the cycle of revenge before it destroys the island."
+      },
+      "afterYouRead": {
+        "summary": [
+          "In the Underworld, Achilles and Agamemnon marvel at Penelope’s faithfulness as the suitors’ ghosts arrive to tell of their doom.",
+          "On his hillside farm, Odysseus tests his frail father Laertes one last time before dropping the disguise and embracing him—proving who he is with the scar and childhood memories of the orchard trees.",
+          "The suitors’ enraged families march to battle. Laertes kills Antinous’s father, but before full civil war erupts, Zeus hurls a thunderbolt and Athena commands both sides to lay down arms and swear lasting peace."
+        ],
+        "connects": "Brings the epic to a balanced close: home restored, family reunited, and vengeance finally put to rest."
+      },
+      "entitiesIntroduced": []
+    }
+  ],
+  "entities": {
+    "odysseus": {
+      "name": "Odysseus",
+      "type": "person",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "King of Ithaca, veteran of Troy, and famously resourceful strategist trying to reach home after ten years of war."
+    },
+    "telemachus": {
+      "name": "Telemachus",
+      "type": "person",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "Odysseus and Penelope’s young son, who was only an infant when his father sailed for Troy."
+    },
+    "penelope": {
+      "name": "Penelope",
+      "type": "person",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "Odysseus’s faithful, sharp-witted wife who holds off dozens of suitors vying for her hand and the throne of Ithaca."
+    },
+    "athena": {
+      "name": "Athena",
+      "type": "god",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "Goddess of wisdom and strategic warfare, and the devoted protector of Odysseus and his family."
+    },
+    "zeus": {
+      "name": "Zeus",
+      "type": "god",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "King of the Olympian gods, upholder of justice, oaths, and the sacred law of hospitality."
+    },
+    "poseidon": {
+      "name": "Poseidon",
+      "type": "god",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "God of the sea and earthquakes, fiercely angry at Odysseus."
+    },
+    "ithaca": {
+      "name": "Ithaca",
+      "type": "place",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "Odysseus’s rocky island kingdom in the Ionian Sea—modest in wealth, deeply beloved as home."
+    },
+    "suitors": {
+      "name": "The Suitors",
+      "type": "person",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "Over a hundred wealthy young nobles from Ithaca and nearby islands who occupy Odysseus’s palace, devouring his estate while pressuring Penelope to remarry."
+    },
+    "xenia": {
+      "name": "Xenia (Hospitality)",
+      "type": "lore",
+      "firstIntroducedChapter": 1,
+      "spoilerFreeDesc": "The sacred ancient Greek code binding host and guest in mutual respect, generosity, and protection under Zeus."
+    },
+    "antinous": {
+      "name": "Antinous",
+      "type": "person",
+      "firstIntroducedChapter": 2,
+      "spoilerFreeDesc": "The boldest, most aggressive, and most arrogant leader of the suitors."
+    },
+    "eurymachus": {
+      "name": "Eurymachus",
+      "type": "person",
+      "firstIntroducedChapter": 2,
+      "spoilerFreeDesc": "A smooth-talking, manipulative suitor who often masks ruthless ambition behind polite words."
+    },
+    "mentor": {
+      "name": "Mentor",
+      "type": "person",
+      "firstIntroducedChapter": 2,
+      "spoilerFreeDesc": "An elderly, trusted friend of Odysseus left to look after his household—whose appearance Athena frequently borrows."
+    },
+    "eurycleia": {
+      "name": "Eurycleia",
+      "type": "person",
+      "firstIntroducedChapter": 2,
+      "spoilerFreeDesc": "The devoted old nurse who raised both Odysseus and Telemachus."
+    },
+    "laertes": {
+      "name": "Laertes",
+      "type": "person",
+      "firstIntroducedChapter": 2,
+      "spoilerFreeDesc": "Odysseus’s aging father, who has withdrawn in grief to a simple rural farm."
+    },
+    "nestor": {
+      "name": "Nestor",
+      "type": "person",
+      "firstIntroducedChapter": 3,
+      "spoilerFreeDesc": "Aged king of Pylos, famed for his piety, hospitality, and long recollections of the Trojan War."
+    },
+    "pylos": {
+      "name": "Pylos",
+      "type": "place",
+      "firstIntroducedChapter": 3,
+      "spoilerFreeDesc": "Coastal kingdom ruled by King Nestor and Telemachus’s first stop abroad."
+    },
+    "agamemnon": {
+      "name": "Agamemnon",
+      "type": "person",
+      "firstIntroducedChapter": 3,
+      "spoilerFreeDesc": "Commander-in-chief of the Greeks at Troy, whose homecoming serves as a stark cautionary tale throughout the epic."
+    },
+    "orestes": {
+      "name": "Orestes",
+      "type": "person",
+      "firstIntroducedChapter": 3,
+      "spoilerFreeDesc": "Son of Agamemnon, repeatedly praised by the gods and elders as a model of filial loyalty and courage."
+    },
+    "menelaus": {
+      "name": "Menelaus",
+      "type": "person",
+      "firstIntroducedChapter": 4,
+      "spoilerFreeDesc": "King of Sparta and brother of Agamemnon, who returned home wealthy after long wanderings in the eastern Mediterranean."
+    },
+    "helen": {
+      "name": "Helen",
+      "type": "person",
+      "firstIntroducedChapter": 4,
+      "spoilerFreeDesc": "Queen of Sparta, whose departure for Troy sparked the ten-year war. Perceptive, poised, and haunted by the past."
+    },
+    "sparta": {
+      "name": "Sparta",
+      "type": "place",
+      "firstIntroducedChapter": 4,
+      "spoilerFreeDesc": "Wealthy inland kingdom of Menelaus and Helen."
+    },
+    "proteus": {
+      "name": "Proteus",
+      "type": "god",
+      "firstIntroducedChapter": 4,
+      "spoilerFreeDesc": "The shape-shifting Old Man of the Sea who reveals truths only to those who hold him fast."
+    },
+    "calypso": {
+      "name": "Calypso",
+      "type": "god",
+      "firstIntroducedChapter": 4,
+      "spoilerFreeDesc": "A captivating sea nymph who holds Odysseus on her lush island of Ogygia, longing to make him her immortal husband."
+    },
+    "hermes": {
+      "name": "Hermes",
+      "type": "god",
+      "firstIntroducedChapter": 5,
+      "spoilerFreeDesc": "Swift messenger of the gods and patron of travelers, guides, and clever tricks."
+    },
+    "ogygia": {
+      "name": "Ogygia",
+      "type": "place",
+      "firstIntroducedChapter": 5,
+      "spoilerFreeDesc": "Calypso’s secluded, paradisiacal island at the far edge of the sea."
+    },
+    "scheria": {
+      "name": "Scheria",
+      "type": "place",
+      "firstIntroducedChapter": 5,
+      "spoilerFreeDesc": "Prosperous island homeland of the Phaeacians, blessed with swift ships and timeless gardens."
+    },
+    "nausicaa": {
+      "name": "Nausicaa",
+      "type": "person",
+      "firstIntroducedChapter": 6,
+      "spoilerFreeDesc": "Brave, poised young princess of Phaeacia who first discovers and aids the shipwrecked Odysseus."
+    },
+    "phaeacians": {
+      "name": "The Phaeacians",
+      "type": "person",
+      "firstIntroducedChapter": 6,
+      "spoilerFreeDesc": "A cultured, peace-loving seafaring people known for effortless hospitality and magical, swift ships."
+    },
+    "alcinous": {
+      "name": "Alcinous",
+      "type": "person",
+      "firstIntroducedChapter": 7,
+      "spoilerFreeDesc": "Generous king of Phaeacia who hosts Odysseus with feasts, games, and the promise of passage home."
+    },
+    "arete": {
+      "name": "Arete",
+      "type": "person",
+      "firstIntroducedChapter": 7,
+      "spoilerFreeDesc": "Deeply respected queen of Phaeacia whose judgment carries great weight across the kingdom."
+    },
+    "demodocus": {
+      "name": "Demodocus",
+      "type": "person",
+      "firstIntroducedChapter": 8,
+      "spoilerFreeDesc": "The gifted blind minstrel of Phaeacia whose songs of Troy stir Odysseus to tears."
+    },
+    "trojan_horse": {
+      "name": "The Trojan Horse",
+      "type": "lore",
+      "firstIntroducedChapter": 8,
+      "spoilerFreeDesc": "Odysseus’s legendary wooden horse stratagem that ended the ten-year siege of Troy."
+    },
+    "polyphemus": {
+      "name": "Polyphemus",
+      "type": "person",
+      "firstIntroducedChapter": 9,
+      "spoilerFreeDesc": "A brutal, one-eyed Cyclops shepherd and son of Poseidon who laughs at the laws of Zeus."
+    },
+    "cyclopes": {
+      "name": "The Cyclopes",
+      "type": "person",
+      "firstIntroducedChapter": 9,
+      "spoilerFreeDesc": "Lawless, giant one-eyed shepherds who live in isolated caves with no assemblies or regard for hospitality."
+    },
+    "lotus_eaters": {
+      "name": "The Lotus-Eaters",
+      "type": "person",
+      "firstIntroducedChapter": 9,
+      "spoilerFreeDesc": "A gentle coastal people whose sweet lotus fruit makes travelers forget all desire to go home."
+    },
+    "aeolus": {
+      "name": "Aeolus",
+      "type": "god",
+      "firstIntroducedChapter": 10,
+      "spoilerFreeDesc": "Keeper of the winds, who dwells on a floating island with his family."
+    },
+    "laestrygonians": {
+      "name": "The Laestrygonians",
+      "type": "person",
+      "firstIntroducedChapter": 10,
+      "spoilerFreeDesc": "Colossal cannibal giants who ambush Odysseus’s fleet in a sheer-walled harbor."
+    },
+    "circe": {
+      "name": "Circe",
+      "type": "god",
+      "firstIntroducedChapter": 10,
+      "spoilerFreeDesc": "Daughter of the Sun and formidable enchantress living on the wooded island of Aeaea."
+    },
+    "aeaea": {
+      "name": "Aeaea",
+      "type": "place",
+      "firstIntroducedChapter": 10,
+      "spoilerFreeDesc": "Circe’s mysterious forested island where tamed wolves and lions roam the halls."
+    },
+    "tiresias": {
+      "name": "Tiresias",
+      "type": "person",
+      "firstIntroducedChapter": 11,
+      "spoilerFreeDesc": "The legendary blind prophet of Thebes, the only soul in the Underworld allowed to keep a clear mind after death."
+    },
+    "anticleia": {
+      "name": "Anticleia",
+      "type": "person",
+      "firstIntroducedChapter": 11,
+      "spoilerFreeDesc": "Odysseus’s mother, whom he meets in the Underworld."
+    },
+    "achilles": {
+      "name": "Achilles",
+      "type": "person",
+      "firstIntroducedChapter": 11,
+      "spoilerFreeDesc": "Greatest Greek warrior of the Trojan War, whose spirit offers a striking reassessment of glory and death."
+    },
+    "underworld": {
+      "name": "The Underworld",
+      "type": "place",
+      "firstIntroducedChapter": 11,
+      "spoilerFreeDesc": "The shadowy realm of Hades at the outer edge of the world, where the spirits of the dead dwell."
+    },
+    "sirens": {
+      "name": "The Sirens",
+      "type": "person",
+      "firstIntroducedChapter": 12,
+      "spoilerFreeDesc": "Alluring coastal beings whose irresistible song lures sailors to their deaths—not just with pleasure, but with the promise of knowledge."
+    },
+    "scylla": {
+      "name": "Scylla",
+      "type": "lore",
+      "firstIntroducedChapter": 12,
+      "spoilerFreeDesc": "A six-headed cliff-dwelling monster guarding one side of a narrow sea strait."
+    },
+    "charybdis": {
+      "name": "Charybdis",
+      "type": "lore",
+      "firstIntroducedChapter": 12,
+      "spoilerFreeDesc": "A towering whirlpool opposite Scylla that swallows and vomits the dark sea three times a day."
+    },
+    "thrinacia": {
+      "name": "Thrinacia",
+      "type": "place",
+      "firstIntroducedChapter": 12,
+      "spoilerFreeDesc": "Sacred island pasture of the Sun god Helios’s immortal herds."
+    },
+    "helios": {
+      "name": "Helios",
+      "type": "god",
+      "firstIntroducedChapter": 12,
+      "spoilerFreeDesc": "God of the Sun, who sees and hears everything on earth and treasures his sacred cattle."
+    },
+    "eumaeus": {
+      "name": "Eumaeus",
+      "type": "person",
+      "firstIntroducedChapter": 13,
+      "spoilerFreeDesc": "Odysseus’s humble, fiercely loyal swineherd living in the hills above the palace."
+    },
+    "theoclymenus": {
+      "name": "Theoclymenus",
+      "type": "person",
+      "firstIntroducedChapter": 15,
+      "spoilerFreeDesc": "A fugitive prophet from a gifted seer lineage who travels back to Ithaca with Telemachus."
+    },
+    "argus": {
+      "name": "Argus",
+      "type": "person",
+      "firstIntroducedChapter": 17,
+      "spoilerFreeDesc": "Odysseus’s once-swift hunting hound, now twenty years old and lying neglected outside the palace gate."
+    },
+    "melanthius": {
+      "name": "Melanthius",
+      "type": "person",
+      "firstIntroducedChapter": 17,
+      "spoilerFreeDesc": "An arrogant, disloyal goatherd who sides wholeheartedly with the suitors."
+    },
+    "amphinomus": {
+      "name": "Amphinomus",
+      "type": "person",
+      "firstIntroducedChapter": 18,
+      "spoilerFreeDesc": "The most courteous and thoughtful of the suitors, favored by Penelope for his good sense."
+    },
+    "odysseus_bow": {
+      "name": "Odysseus’s Great Bow",
+      "type": "lore",
+      "firstIntroducedChapter": 19,
+      "spoilerFreeDesc": "A prized composite bow left behind in Ithaca’s storeroom—a gift from an old friend, impossible for lesser hands to string."
+    },
+    "philoetius": {
+      "name": "Philoetius",
+      "type": "person",
+      "firstIntroducedChapter": 20,
+      "spoilerFreeDesc": "A loyal cowherd who fiercely misses Odysseus and despises the suitors’ greed."
+    }
+  }
+}
