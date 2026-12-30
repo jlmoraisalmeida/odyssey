@@ -91,5 +91,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Red Book running at http://localhost:${PORT}`);
+  console.log(`Odyssey Companion running at http://localhost:${PORT}`);
 });
